@@ -1,0 +1,7 @@
+LAMU TIMESERIES DATA DICTIONARY
+
+A brief explanation of the newly added columns to both daily and hourly datasets
+
+#1. sl_spline(m) -> column containing sea level measurements (in meters) that have been interpolated using the spline interpolation method.
+#2. sl_poly(m) -> column containing sea level measurements (in meters) that have been interpolated using the polynomial interpolation method.
+#3. sl_ffill(m) -> column containing sea level measurements (in meters) where missing values have been filled using the forward-filling method. Forward-filling refers to a technique where in a series of data, a missing value is replaced by the immediate previous data point in the series.

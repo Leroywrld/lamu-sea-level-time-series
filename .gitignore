@@ -1,0 +1,17 @@
+conda-meta/
+DLLs/
+etc/
+include/
+Lib/
+Library/
+libs/
+Scripts/
+share/
+Tools/
+*.nonadmin
+*.dll
+*.zip
+*.bat
+*.pdb
+*.exe
+*LICENSE_PYTHON.txt
